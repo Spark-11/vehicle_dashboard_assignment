@@ -1,6 +1,6 @@
 # 🚗 Vehicle Registration Analytics Dashboard
 An interactive, investor-focused analytics dashboard for exploring India's vehicle registration trends across manufacturers, categories, and time periods. Built with Streamlit and Plotly for real-time data visualization and actionable business insights.
-
+- <a href="https://drive.google.com/file/d/1RE7QT2D-PbwTF0msN7eR9lUFqqUiLU8j/view?usp=sharing">Demo Video</a>
 ## 📋 Project Overview
 This dashboard provides comprehensive analysis of vehicle registration data in India, helping investors and analysts identify market trends, growth opportunities, and competitive dynamics in the automotive sector. The application processes registration data across different vehicle categories (2W, 3W, 4W) and major manufacturers to deliver actionable insights.
 
